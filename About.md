@@ -4,7 +4,7 @@ This project started when I had to use Airbnb to find housing for my summer inte
 
 Throughout this process, I've learned a lot about modern frameworks and technologies including but not limited to using APIs, developing an API and web app with Flask, and refining my skills with Python, Selenium, HTML, CSS, Javascript, JQuery, and responsive design.
 
-I am currently not hosting this web app and API, as the selenium webscraper could not work effectively and for free on pythonanywhere, so I've shown it below.
+Although I deployed the project here: [`http://ryanbordo.pythonanywhere.com/`](http://ryanbordo.pythonanywhere.com/) , it is not functional on this site, as the selenium webscraper could not work effectively and for free on pythonanywhere, so I've shown it below.
 
 The Flask app doubles as both an API and web app. On the home page is the easy to use web app:
 
