@@ -2,7 +2,7 @@ Welcome to the Airbnb-Stay-API-And-Web-App!
 
 This project started when I had to use Airbnb to find housing for my summer internship in DC. I realized that there was a lot of information that is hidden from users about the stay, and I decided I wanted to change that. First, Airbnb hides the exact location of the host, which does aid in privacy in security, but sometimes this is important when deciding which place is best for your. Also, I developed a rent estimation algorithm that uses Zillow, Redfin, other APIs, and public data to estimate how much a host pays to run their Airbnb to determine how "fair" the stay price is for a user.
 
-Throughout this process, I've learned a lot about modern frameworks and technologies including but not limited to using APIs, developing an API and web app with Flask, and refining my skills with Python, Selenium, HTML, CSS, JavaScript, JQuery, and responsive design.
+Throughout this process, I've learned a lot about modern frameworks and technologies including but not limited to using APIs, developing an API and web app with Flask, and refining my skills with Python, Selenium, HTML, CSS, JavaScript, jQuery, and responsive design.
 
 Although I deployed the project here: [`http://ryanbordo.pythonanywhere.com/`](http://ryanbordo.pythonanywhere.com/) , it is not functional on this site, as the selenium webscraper could not work effectively and for free on pythonanywhere, so I've shown its functionality below.
 
