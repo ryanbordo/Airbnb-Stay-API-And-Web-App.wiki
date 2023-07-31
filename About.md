@@ -16,10 +16,10 @@ The Flask app doubles as both an API and web app. On the home page is the easy t
 
 This also returns the most recent search at the top, right under the search bar, with relevant error messages:
 
-![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/40d1319e-0fc1-4dd1-b371-5146b5337b6b)
+![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/b04ea651-38b9-487f-8ada-97064c6bbae2)
 
 The web app also features responsive design for mobile/narrow users:
 
-![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/de6511d2-921c-4d76-9747-648f96e984d7)
+![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/c9525bcd-a07b-4124-ba9e-449ab3f1cc62)
 
 
