@@ -24,7 +24,9 @@ The web app also features responsive design for mobile/narrow users:
 
 The API can be used similarly and provides the same information as the web app at the path 'home/airbnb-API' and takes the argument 'url' which requires an encoded url (although may work without encoding depending on the browser):
 
-ex. http://<host and domain name>/airbnb-API?url=<your airbnb url>
+ex. http://.../airbnb-API?url=...
+
+replacing the two ... with the host + domain name and airbnb url respectively
 
 ![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/31ef65fa-225e-4731-b11e-6f1b9e8e2cbf)
 
