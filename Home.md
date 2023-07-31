@@ -8,9 +8,9 @@ I am currently not hosting this web app and API, as the selenium webscraper coul
 
 The Flask app doubles as both an API and web app. On the home page is the easy to use web app:
 
-![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/aa62be55-4bdb-4c25-a08b-58a87b67db6e)
+![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/d3695306-9d85-4e12-abcd-3d2095780dac)
 
-![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/22fa8b70-1004-4485-acd9-4babfb5ae6e8)
+![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/e0ddced3-ffa0-459c-a4ae-e0e606cebaf3)
 
 ![image](https://github.com/ryanbordo/Airbnb-Stay-API-And-Web-App/assets/61034123/5fd44774-ceca-4ebc-8649-55dde90e0bd3)
 
